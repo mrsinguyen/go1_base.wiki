@@ -18,3 +18,8 @@
 * **Services:**
   * [helper.content_render](/andytruong/at_base/wiki/7.x-2.x-helper-content_render)
   * [helper.profile](/andytruong/at_base/wiki/7.x-2.x-helper-profile)
+
+
+***
+
+**Stable branch**: 7.x-2.x
