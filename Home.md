@@ -1,1 +1,1 @@
-Welcome to the at_base wiki!
+Hello world!
