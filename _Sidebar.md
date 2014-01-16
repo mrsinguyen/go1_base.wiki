@@ -5,7 +5,7 @@
 1. [Twig](/andytruong/at_base/wiki/7.x-2.x-twig-recipes)
 1. [Easy Block](/andytruong/at_base/wiki/7.x-2.x-easy-block)
 1. [Easy Routing](/andytruong/at_base/wiki/7.x-2.x-easy-routing)
-1. Entity Template
+1. [Entity Template](https://github.com/andytruong/at_base/blob/7.x-2.x/lib/Hook/Entity/View_Alter.php)
 * **Drush Commands:**
   * [Drush: at_require/atr](/andytruong/at_base/wiki/7.x-2.x-drush-at-require)
   * [Drush: at_services](/andytruong/at_base/wiki/7.x-2.x-drush-at-services)
