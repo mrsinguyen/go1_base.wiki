@@ -8,6 +8,7 @@
 1. Entity Template
 * **Drush Commands**:
   * [Drush: at_require/atr](/andytruong/at_base/wiki/7.x-2.x-drush-at-require)
+  * [Drush: at_services](/andytruong/at_base/wiki/7.x-2.x-drush-at-services)
 * **Functions**:
   * [Function: at_id()](/andytruong/at_base/wiki/7.x-2.x-function:-at-id)
   * [Function: at_module()](/andytruong/at_base/wiki/7.x-2.x-function:-at-modules)
