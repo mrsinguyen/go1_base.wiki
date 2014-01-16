@@ -11,8 +11,9 @@
   * [Drush: at_services](/andytruong/at_base/wiki/7.x-2.x-drush-at-services)
 * **Functions:**
   * [Function: at_id()](/andytruong/at_base/wiki/7.x-2.x-function:-at-id)
-  * [Function: at_module()](/andytruong/at_base/wiki/7.x-2.x-function:-at-modules)
+  * [Function: at_modules()](/andytruong/at_base/wiki/7.x-2.x-function:-at-modules)
   * [Function: at_cache()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_cache)
+  * [Function: at_cache_flush_by_tags()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_cache_flush_by_tags)
   * [Function: at_library()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_library)
 * **Services:**
   * [helper.content_render](/andytruong/at_base/wiki/7.x-2.x-helper-content_render)
