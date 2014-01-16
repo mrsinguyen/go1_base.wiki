@@ -2,7 +2,7 @@
 1. [Service Container](/andytruong/at_base/wiki/7.x-2.x-service-container)
 1. [Config](/andytruong/at_base/wiki/7.x-2.x-config)
   * [Config files](/andytruong/at_base/wiki/7.x-2.x-config-files)
-1.**Caching**
+1. **Caching**
   * [at_cache()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_cache)
   * [Cache Tagging](/andytruong/at_base/wiki/7.x-2.x-cache-tagging)
   * [Cache Warming](/andytruong/at_base/wiki/7.x-2.x-cache-warming)
