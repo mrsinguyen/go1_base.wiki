@@ -1,7 +1,7 @@
 1. [Autoload](/andytruong/at_base/wiki/7.x-2.x-autoload)
 1. [Cache Warming](/andytruong/at_base/wiki/7.x-2.x-cache-warming)
 1. [Config](/andytruong/at_base/wiki/7.x-2.x-config)
-  *[Config files](/andytruong/at_base/wiki/7.x-2.x-config-files)
+  * [Config files](/andytruong/at_base/wiki/7.x-2.x-config-files)
 1. [Twig](/andytruong/at_base/wiki/7.x-2.x-twig-recipes)
 1. [Easy Block](/andytruong/at_base/wiki/7.x-2.x-easy-block)
 1. [Easy Routing](/andytruong/at_base/wiki/7.x-2.x-easy-routing)
