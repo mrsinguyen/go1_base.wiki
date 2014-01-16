@@ -13,4 +13,7 @@
   * [Function: at_id()](/andytruong/at_base/wiki/7.x-2.x-function:-at-id)
   * [Function: at_module()](/andytruong/at_base/wiki/7.x-2.x-function:-at-modules)
   * [Function: at_cache()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_cache)
-  * [Service: helper.profile](/andytruong/at_base/wiki/7.x-2.x-helper-profile)
+  * [Function: at_library()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_library)
+* Services:
+  * [helper.content_render](/andytruong/at_base/wiki/7.x-2.x-helper-content_render)
+  * [helper.profile](/andytruong/at_base/wiki/7.x-2.x-helper-profile)
