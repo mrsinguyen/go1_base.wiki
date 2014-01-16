@@ -6,14 +6,14 @@
 1. [Easy Block](/andytruong/at_base/wiki/7.x-2.x-easy-block)
 1. [Easy Routing](/andytruong/at_base/wiki/7.x-2.x-easy-routing)
 1. Entity Template
-* **Drush Commands**:
+* **Drush Commands:**
   * [Drush: at_require/atr](/andytruong/at_base/wiki/7.x-2.x-drush-at-require)
   * [Drush: at_services](/andytruong/at_base/wiki/7.x-2.x-drush-at-services)
-* **Functions**:
+* **Functions:**
   * [Function: at_id()](/andytruong/at_base/wiki/7.x-2.x-function:-at-id)
   * [Function: at_module()](/andytruong/at_base/wiki/7.x-2.x-function:-at-modules)
   * [Function: at_cache()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_cache)
   * [Function: at_library()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_library)
-* Services:
+* **Services:**
   * [helper.content_render](/andytruong/at_base/wiki/7.x-2.x-helper-content_render)
   * [helper.profile](/andytruong/at_base/wiki/7.x-2.x-helper-profile)
