@@ -25,6 +25,7 @@
   * [helper.content_render](/andytruong/at_base/wiki/7.x-2.x-helper-content_render)
   * [helper.real_path](/andytruong/at_base/wiki/7.x-2.x-helper-real_path)
   * [helper.timer](/andytruong/at_base/wiki/7.x-2.x-helper-timer)
+  * [controller.resolver](/andytruong/at_base/wiki/7.x-2.x-controller-resolver)
   * [expression_language](/andytruong/at_base/wiki/7.x-2.x-expression_language)
 
 ***
