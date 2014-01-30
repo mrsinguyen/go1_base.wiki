@@ -11,6 +11,7 @@
   * [twig](/andytruong/at_base/wiki/7.x-2.x-twig-service) Service
   * [twig_string](/andytruong/at_base/wiki/7.x-2.x-twig-string-service) Service
   * [Recipes](/andytruong/at_base/wiki/7.x-2.x-twig-recipes)
+  * [Extends](/andytruong/at_base/wiki/7.x-2.x-twig:extends)
 1. [Easy Block](/andytruong/at_base/wiki/7.x-2.x-easy-block)
 1. [Easy Routing](/andytruong/at_base/wiki/7.x-2.x-easy-routing)
 1. [Entity Template](https://github.com/andytruong/at_base/blob/7.x-2.x/lib/Hook/Entity/View_Alter.php)
