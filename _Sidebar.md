@@ -14,11 +14,12 @@
   * [Extends](/andytruong/at_base/wiki/7.x-2.x-twig:extends)
 1. [Easy Block](/andytruong/at_base/wiki/7.x-2.x-easy-block)
 1. [Easy Routing](/andytruong/at_base/wiki/7.x-2.x-easy-routing)
+1. [Easy Breadcrumb](/andytruong/at_base/wiki/7.x-2.x-easy-breadcrumb)
 1. [Entity Template](/andytruong/at_base/blob/dev-master/lib/Hook/Entity/View_Alter.php)
-* **Drush Commands:**
+1. **Drush Commands:**
   * [Drush: at_require/atr](/andytruong/at_base/wiki/7.x-2.x-drush-at-require)
   * [Drush: at_services](/andytruong/at_base/wiki/7.x-2.x-drush-at-services)
-* **Functions:**
+1. **Functions:**
   * [Function: at_id()](/andytruong/at_base/wiki/7.x-2.x-function:-at-id)
   * [Function: at_modules()](/andytruong/at_base/wiki/7.x-2.x-function:-at-modules)
   * [Function: at_library()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_library)
@@ -28,6 +29,7 @@
   * [helper.timer](/andytruong/at_base/wiki/7.x-2.x-helper-timer)
   * [controller.resolver](/andytruong/at_base/wiki/7.x-2.x-controller-resolver)
   * [expression_language](/andytruong/at_base/wiki/7.x-2.x-expression_language)
+1. [Misc](/andytruong/at_base/wiki/Misc)
 1. [Status](/andytruong/at_base/wiki/Status)
 
 [![Build Status](https://secure.travis-ci.org/andytruong/at_base.png?branch=dev-master)](http://travis-ci.org/andytruong/at_base) [![Scrutinizer Quality Score](https://scrutinizer-ci.com/g/andytruong/at_base/badges/quality-score.png?s=39af17d2e4d93781aa543a306eb9f5b264dc839a)](https://scrutinizer-ci.com/g/andytruong/at_base/)
