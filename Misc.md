@@ -1,2 +1,2 @@
 1. Provide hook_node_save($node) — The missing hook for Drupal 7, we had to implements hook_node_insert() and hook_node_update() for just one logic, now we have it, **hook_node_save()** — hook_node_presave() is still good, but on that step we does not have NID yet.
-1. `entity_bundle($entity_type, $entity);`: Get bundle name of en entity.
+1. `entity_bundle($entity_type, $entity);`: Get bundle name of an entity.
