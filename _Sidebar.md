@@ -23,6 +23,7 @@
   * [Function: at_id()](/andytruong/at_base/wiki/7.x-2.x-function:-at-id)
   * [Function: at_modules()](/andytruong/at_base/wiki/7.x-2.x-function:-at-modules)
   * [Function: at_library()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_library)
+  * [Function: at_fn()](/andytruong/at_base/wiki/7.x-2.x-Function:-at_fn)
 * **Services:**
   * [helper.content_render](/andytruong/at_base/wiki/7.x-2.x-helper-content-render)
   * [helper.real_path](/andytruong/at_base/wiki/7.x-2.x-helper-real_path)
