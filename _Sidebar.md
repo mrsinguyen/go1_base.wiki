@@ -33,4 +33,4 @@
 1. [Misc](/atdrupal/at_base/wiki/Misc)
 1. [Status](/atdrupal/at_base/wiki/Status)
 
-[![Build Status](https://secure.travis-ci.org/andytruong/at_base.png?branch=dev-master)](http://travis-ci.org/andytruong/at_base) [![Scrutinizer Quality Score](https://scrutinizer-ci.com/g/atdrupal/at_base/badges/quality-score.png?s=39af17d2e4d93781aa543a306eb9f5b264dc839a)](https://scrutinizer-ci.com/g/atdrupal/at_base/)
+[![Build Status](https://secure.travis-ci.org/atdrupal/at_base.png?branch=dev-master)](http://travis-ci.org/atdrupal/at_base) [![Scrutinizer Quality Score](https://scrutinizer-ci.com/g/andytruong/at_base/badges/quality-score.png?s=39af17d2e4d93781aa543a306eb9f5b264dc839a)](https://scrutinizer-ci.com/g/andytruong/at_base/)
