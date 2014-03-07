@@ -30,6 +30,7 @@
   * [helper.timer](/atdrupal/at_base/wiki/7.x-2.x-helper-timer)
   * [controller.resolver](/atdrupal/at_base/wiki/7.x-2.x-controller-resolver)
   * [expression_language](/atdrupal/at_base/wiki/7.x-2.x-expression_language)
+  * [Key Value (expirable) storage](/atdrupal/at_base/wiki/7.x-2.x-kv)
 1. [Misc](/atdrupal/at_base/wiki/Misc)
 1. [Status](/atdrupal/at_base/wiki/Status)
 
