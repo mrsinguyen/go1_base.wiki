@@ -34,9 +34,9 @@
 1. [Misc](/atdrupal/at_base/wiki/Misc)
 1. [Status](/atdrupal/at_base/wiki/Status)
 1. Tools for Development enviroment
-  1. /devel/php improved
-  1. /at/sql
-  1. /at/twig
-  1. Kint integration
+  1. [/devel/php improved](/atdrupal/at_base/wiki/7.x-2.x-devel-php)
+  1. [/at/sql](/atdrupal/at_base/wiki/7.x-2.x-at-sql)
+  1. [/at/twig](/atdrupal/at_base/wiki/7.x-2.x-at-twig)
+  1. [Kint integration](/atdrupal/at_base/wiki/7.x-2.x-at-debug)
 
 [![Build Status](https://secure.travis-ci.org/atdrupal/at_base.png?branch=dev-master)](http://travis-ci.org/atdrupal/at_base) [![Scrutinizer Quality Score](https://scrutinizer-ci.com/g/andytruong/at_base/badges/quality-score.png?s=39af17d2e4d93781aa543a306eb9f5b264dc839a)](https://scrutinizer-ci.com/g/andytruong/at_base/)
